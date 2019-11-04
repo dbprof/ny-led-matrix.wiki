@@ -1,4 +1,4 @@
-# ARDUINO CANDY BOWL
+# LED MATRIX FOR NEW YEAR CELEBRATION
 [![Видео](https://github.com/dbprof/ny-led-matrix/blob/master/video.png)](https://youtu.be/xdceuaSyvG4)
 
 Рассказываю как собрать собрать не просто новогоднюю гирлянду, а целую светодиодную матрицу. Разместить ее можно прямо в проеме окна, чтобы порадовать и поднять настроение не только себе, но и окружающим! Эту красоту я увидел в прошлом году у замечательного изобретателя AlexGyver (https://alexgyver.ru/gyvermatrixbt/) и воссоздал для себя с обратным отсчетом времени до нового года.
